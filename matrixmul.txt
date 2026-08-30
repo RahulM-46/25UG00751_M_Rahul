@@ -1,0 +1,53 @@
+read
+istore 0
+read
+istore 1
+read
+istore 2
+read
+istore 3
+
+read
+istore 4
+read
+istore 5
+read
+istore 6
+read
+istore 7
+
+iload 0
+iload 4
+imul
+iload 1
+iload 6
+imul
+iadd
+print
+
+iload 0
+iload 5
+imul
+iload 1
+iload 7
+imul
+iadd
+print
+
+iload 2
+iload 4
+imul
+iload 3
+iload 6
+imul
+iadd
+print
+
+iload 2
+iload 5
+imul
+iload 3
+iload 7
+imul
+iadd
+print

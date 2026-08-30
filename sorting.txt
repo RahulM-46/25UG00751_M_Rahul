@@ -1,0 +1,273 @@
+read
+istore 0
+ldc 2147483647
+istore 1
+ldc 2147483647
+istore 2
+ldc 2147483647
+istore 3
+ldc 2147483647
+istore 4
+ldc 2147483647
+istore 5
+iload 0
+ldc 1
+isub
+iflt 18
+read
+istore 1
+iload 0
+ldc 2
+isub
+iflt 24
+read
+istore 2
+iload 0
+ldc 3
+isub
+iflt 30
+read
+istore 3
+iload 0
+ldc 4
+isub
+iflt 36
+read
+istore 4
+iload 0
+ldc 5
+isub
+iflt 42
+read
+istore 5
+iload 1
+iload 2
+isub
+ifgt 48
+ldc 0
+ifeq 52
+iload 1
+iload 2
+istore 1
+istore 2
+iload 2
+iload 3
+isub
+ifgt 58
+ldc 0
+ifeq 62
+iload 2
+iload 3
+istore 2
+istore 3
+iload 3
+iload 4
+isub
+ifgt 68
+ldc 0
+ifeq 72
+iload 3
+iload 4
+istore 3
+istore 4
+iload 4
+iload 5
+isub
+ifgt 78
+ldc 0
+ifeq 82
+iload 4
+iload 5
+istore 4
+istore 5
+iload 1
+iload 2
+isub
+ifgt 88
+ldc 0
+ifeq 92
+iload 1
+iload 2
+istore 1
+istore 2
+iload 2
+iload 3
+isub
+ifgt 98
+ldc 0
+ifeq 102
+iload 2
+iload 3
+istore 2
+istore 3
+iload 3
+iload 4
+isub
+ifgt 108
+ldc 0
+ifeq 112
+iload 3
+iload 4
+istore 3
+istore 4
+iload 4
+iload 5
+isub
+ifgt 118
+ldc 0
+ifeq 122
+iload 4
+iload 5
+istore 4
+istore 5
+iload 1
+iload 2
+isub
+ifgt 128
+ldc 0
+ifeq 132
+iload 1
+iload 2
+istore 1
+istore 2
+iload 2
+iload 3
+isub
+ifgt 138
+ldc 0
+ifeq 142
+iload 2
+iload 3
+istore 2
+istore 3
+iload 3
+iload 4
+isub
+ifgt 148
+ldc 0
+ifeq 152
+iload 3
+iload 4
+istore 3
+istore 4
+iload 4
+iload 5
+isub
+ifgt 158
+ldc 0
+ifeq 162
+iload 4
+iload 5
+istore 4
+istore 5
+iload 1
+iload 2
+isub
+ifgt 168
+ldc 0
+ifeq 172
+iload 1
+iload 2
+istore 1
+istore 2
+iload 2
+iload 3
+isub
+ifgt 178
+ldc 0
+ifeq 182
+iload 2
+iload 3
+istore 2
+istore 3
+iload 3
+iload 4
+isub
+ifgt 188
+ldc 0
+ifeq 192
+iload 3
+iload 4
+istore 3
+istore 4
+iload 4
+iload 5
+isub
+ifgt 198
+ldc 0
+ifeq 202
+iload 4
+iload 5
+istore 4
+istore 5
+iload 1
+iload 2
+isub
+ifgt 208
+ldc 0
+ifeq 212
+iload 1
+iload 2
+istore 1
+istore 2
+iload 2
+iload 3
+isub
+ifgt 218
+ldc 0
+ifeq 222
+iload 2
+iload 3
+istore 2
+istore 3
+iload 3
+iload 4
+isub
+ifgt 228
+ldc 0
+ifeq 232
+iload 3
+iload 4
+istore 3
+istore 4
+iload 4
+iload 5
+isub
+ifgt 238
+ldc 0
+ifeq 242
+iload 4
+iload 5
+istore 4
+istore 5
+iload 0
+ldc 1
+isub
+iflt 248
+iload 1
+print
+iload 0
+ldc 2
+isub
+iflt 254
+iload 2
+print
+iload 0
+ldc 3
+isub
+iflt 260
+iload 3
+print
+iload 0
+ldc 4
+isub
+iflt 266
+iload 4
+print
+iload 0
+ldc 5
+isub
+iflt 272
+iload 5
+print
+
